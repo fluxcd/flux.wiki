@@ -31,7 +31,7 @@ Then, independently,
  - `invalid` -- this issue doesn't apply or doesn't make sense (this issue should be closed)
  - `wontfix` -- an executive decision was made not to address this (this issue should be closed)
  - `blocked(-decision)` -- this cannot move forward until some out-of-band decision or action is taken
- - `yolo` -- what the heck not?
+ - `yolo` -- why the heck not? wheeeee
  - `boot for now` -- feel free to punt this down the road (deal with it indefinitely later)
 
 ### Estimated size
