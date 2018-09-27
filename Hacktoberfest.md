@@ -30,7 +30,7 @@ If you feel like contributing to Flux, that's great! Here's a few things we sugg
 1. Read the issue carefully and see if it makes sense to you.
 1. Joins us on [Slack](https://github.com/weaveworks/flux/#getting-help), let us know what you'd like to work on and ask if you have questions. We're happy to help you get started.
 1. When everything's clear, mention on the issue that you're starting to work on a fix.
-1. Check the [contributors doc](https://github.com/weaveworks/flux/master/CONTRIBUTING.md) to get you set up for proposing the fix.
+1. Check the [contributors doc](https://github.com/weaveworks/flux/blob/master/CONTRIBUTING.md) to get you set up for proposing the fix.
 
 We are grateful for all feedback, like commenting on an issue, or creating a new one if you encounter a bug for example ... even if it doesn't count towards your 5 Hacktoberfest patches. :-)
 
