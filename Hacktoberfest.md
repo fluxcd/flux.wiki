@@ -6,10 +6,6 @@ The Flux community is happy and proud to participate in [Hacktoberfest 2018](htt
 
 ## What is Flux
 
-<img src="https://raw.githubusercontent.com/weaveworks/scope/master/imgs/topology.png" width="200" alt="Map you architecture">
-<img src="https://raw.githubusercontent.com/weaveworks/scope/master/imgs/selected.png" width="200" alt="Focus on a single container">
-<img src="https://raw.githubusercontent.com/weaveworks/scope/master/imgs/terminals.png" width="200" alt="Launch a command line.">
-
 [Weave Flux](https://github.com/weaveworks/flux) is a tool to understand your cluster or set of containers better. It makes it very straight-forward to debug and troubleshoot things. Network connections, container information, resource consumption and more is very easily available.
 
 Flux is open source, has been pulled from Docker over 400M times and is used in a variety of different scenarios. Your contribution is going to benefit a lot of people.
