@@ -5,6 +5,10 @@
 The Flux community is happy and proud to participate in [Hacktoberfest 2018](https://hacktoberfest.digitalocean.com/). We believe in Open Source and that contributing should be fun, give you the opportunity to learn something new and that it's generally a good way to get to know other fellow contributors.
 
 ## What is Flux
+![]()
+
+
+<img src="https://i.imgur.com/ip77YRn.png" width="600" alt="Flux is the Gitops operator">
 
 [Weave Flux](https://github.com/weaveworks/flux) is the Kubernetes Gitops operator. It updates the cluster automatically with changes to the config or new images. If you're new, read up on [GitOps](https://www.weave.works/technologies/gitops/) first.
 
