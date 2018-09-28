@@ -29,7 +29,7 @@ You are obviously free to work on [any issue](https://github.com/weaveworks/flux
 If you feel like contributing to Flux, that's great! Here's a few things we suggest you do to get started:
 
 1. Familiarise you with what [Flux](https://github.com/weaveworks/flux) does.
-1. Download it and [play around with it](https://github.com/weaveworks/flux/blob/master/site/standalone/installing.md). If you like to use Helm, check out out [get started doc](https://github.com/weaveworks/flux/blob/master/site/helm-get-started.md) for Helm.
+1. [Play around with it](https://github.com/weaveworks/flux/blob/master/site/standalone/installing.md) first, in a `minikube` instance or a test cluster you have. If you use Helm: check out our [get started doc](https://github.com/weaveworks/flux/blob/master/site/helm-get-started.md) for Helm.
 1. Review the list of [Hacktoberfest issues](https://github.com/weaveworks/flux/issues?q=is%3Aissue+is%3Aopen+label%3A%22hacktoberfest%22) (feel free to pick any others too) and see if there's anything you'd be interested in fixing.
 1. Read the issue carefully and see if it makes sense to you.
 1. Joins us on [Slack](https://github.com/weaveworks/flux/#getting-help), let us know what you'd like to work on and ask if you have questions. We're happy to help you get started.
