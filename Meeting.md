@@ -1,0 +1,22 @@
+# Flux dev meeting
+
+The Flux developer community holds public meetings to discuss where Flux is going, to get feedback and to create an opportunity to get to know each other face-to-face and in a more immediate fashion than on Slack.
+
+The next meeting is going to take place:
+- When: [2018-11-22 17:00 UTC](https://www.timeanddate.com/countdown/generic?iso=20181129T18&p0=1440)
+- Where: [Zoom Call](https://zoom.us/j/287759851)
+
+Before joining, make sure you install the [Zoom client](https://zoom.us) and test Microphone/video settings. If you prefer not to be on camera, or just want to listen in, that's absolutely fine too.
+
+## Agenda and notes
+
+### 2018-11-22
+
+This is going to be the first meeting, we'll want to get to know each other in our community and get feedback. If you're interested in joining the community, this will be a good place to get involved.
+
+1. Quick introductions (who are you, how do you use Flux)
+1. Feedback and questions
+
+#### Notes
+
+<add notes here>
