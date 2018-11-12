@@ -19,4 +19,7 @@ This is going to be the first meeting, we'll want to get to know each other in o
 
 #### Notes
 
+- Attendees:
+- Video upload:
+- Notes:
 `<add notes here>`
