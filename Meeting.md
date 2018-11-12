@@ -19,4 +19,4 @@ This is going to be the first meeting, we'll want to get to know each other in o
 
 #### Notes
 
-<add notes here>
+`<add notes here>`
