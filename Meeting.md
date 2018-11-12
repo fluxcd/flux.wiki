@@ -14,7 +14,8 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 
 This is going to be the first meeting, we'll want to get to know each other in our community and get feedback. If you're interested in joining the community, this will be a good place to get involved.
 
-1. Quick introductions (who are you, how do you use Flux)
+1. Quick introductions (who are you, how do you use Flux)  
+   *If you prefer not to introduce yourself, or just listen in, that's totally fine!*
 1. Feedback and questions
 
 #### Notes
