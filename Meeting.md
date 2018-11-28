@@ -4,7 +4,7 @@ The Flux developer community holds public meetings to discuss where Flux is goin
 
 The next meeting is going to take place:
 - When: [2018-11-28 17:00 UTC](https://www.timeanddate.com/countdown/generic?iso=20181128T17&p0=1440)
-- Where: [Zoom Call](https://zoom.us/j/287759851)
+- Where: [Zoom Call](https://zoom.us/j/290261396)
 
 Before joining, make sure you install the [Zoom client](https://zoom.us) and test Microphone/video settings. If you prefer not to be on camera, or just want to listen in, that's absolutely fine too.
 
