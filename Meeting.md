@@ -10,7 +10,7 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 
 ## Agenda and notes
 
-### 2018-11-22
+### 2018-11-28
 
 This is going to be the first meeting, we'll want to get to know each other in our community and get feedback. If you're interested in joining the community, this will be a good place to get involved.
 
