@@ -15,25 +15,32 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 
 ## Agenda and notes
 
-### <date> TBD
-#### Notes
+### Next meeting: TBD
+#### Agenda
+#### Minutes
 
 - Attendees:
 - Video upload: 
-- Notes:
+- Minutes:
 `<add notes here>`
 
 ### 2018-11-28
-
+#### Agenda
 This is going to be the first meeting, we'll want to get to know each other in our community and get feedback. If you're interested in joining the community, this will be a good place to get involved.
 
 1. Quick introductions (who are you, how do you use Flux)  
    *If you prefer not to introduce yourself, or just listen in, that's totally fine!*
+1. State of Flux (Michael)
+1. Future plans:
+   1. Helm Operator 1.0
+   1. Themed releases
+   1. Integration test machinery
 1. Feedback and questions
+1. Next meeting
 
-#### Notes
+#### Minutes
 
 - Attendees: Brant Bobby, Daniel Holbach, Hidde Beydals, Michael Bridgen, Nick Cabatoff, Stefan Prodan
 - Video upload: https://zoom.us/recording/play/j3XnvYfXYunpobpanrDZ3F-UarqTye7L0QNk9zS04HjNQR8Aqj5OCSg2D47VzQhq?continueMode=true
-- Notes:
+- Minutes:
 `<add notes here>`
