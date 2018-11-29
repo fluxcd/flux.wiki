@@ -21,6 +21,6 @@ This is going to be the first meeting, we'll want to get to know each other in o
 #### Notes
 
 - Attendees:
-- Video upload:
+- Video upload: https://zoom.us/recording/play/j3XnvYfXYunpobpanrDZ3F-UarqTye7L0QNk9zS04HjNQR8Aqj5OCSg2D47VzQhq?continueMode=true
 - Notes:
 `<add notes here>`
