@@ -3,12 +3,20 @@
 The Flux developer community holds public meetings to discuss where Flux is going, to get feedback and to create an opportunity to get to know each other face-to-face and in a more immediate fashion than on Slack.
 
 The next meeting is going to take place:
-- When: [2018-11-28 17:00 UTC](https://www.timeanddate.com/countdown/generic?iso=20181128T17&p0=1440)
+- When: TBD
 - Where: [Zoom Call](https://zoom.us/j/290261396)
 
 Before joining, make sure you install the [Zoom client](https://zoom.us) and test Microphone/video settings. If you prefer not to be on camera, or just want to listen in, that's absolutely fine too.
 
 ## Agenda and notes
+
+### <date> TBD
+#### Notes
+
+- Attendees:
+- Video upload: 
+- Notes:
+`<add notes here>`
 
 ### 2018-11-28
 
@@ -20,7 +28,7 @@ This is going to be the first meeting, we'll want to get to know each other in o
 
 #### Notes
 
-- Attendees:
+- Attendees: Brant Bobby, Daniel Holbach, Hidde Beydals, Michael Bridgen, Nick Cabatoff, Stefan Prodan
 - Video upload: https://zoom.us/recording/play/j3XnvYfXYunpobpanrDZ3F-UarqTye7L0QNk9zS04HjNQR8Aqj5OCSg2D47VzQhq?continueMode=true
 - Notes:
 `<add notes here>`
