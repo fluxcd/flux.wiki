@@ -8,6 +8,11 @@ The next meeting is going to take place:
 
 Before joining, make sure you install the [Zoom client](https://zoom.us) and test Microphone/video settings. If you prefer not to be on camera, or just want to listen in, that's absolutely fine too.
 
+## Past meetings
+
+- [2018-11-28](#2018-11-28)
+
+
 ## Agenda and notes
 
 ### <date> TBD
