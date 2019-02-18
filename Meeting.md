@@ -19,6 +19,8 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 #### Agenda
 
 - Review of actions from last meeting
+- Flux roadmap
+- Integration tests, next steps
 - Plan next meeting
 
 #### Minutes
