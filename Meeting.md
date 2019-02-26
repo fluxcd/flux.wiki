@@ -4,7 +4,7 @@ The Flux developer community holds public meetings to discuss where Flux is goin
 
 The next meeting is going to take place:
 - When: 2019-02-26 17:00 UTC
-- Where: [Zoom Call](https://zoom.us/j/290261396)
+- Where: [Zoom Call](https://zoom.us/j/616308334)
 
 Before joining, make sure you install the [Zoom client](https://zoom.us) and test Microphone/video settings. If you prefer not to be on camera, or just want to listen in, that's absolutely fine too.
 
