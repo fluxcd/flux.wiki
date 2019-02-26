@@ -3,19 +3,32 @@
 The Flux developer community holds public meetings to discuss where Flux is going, to get feedback and to create an opportunity to get to know each other face-to-face and in a more immediate fashion than on Slack.
 
 The next meeting is going to take place:
-- When: 2019-02-26 17:00 UTC
-- Where: [Zoom Call](https://zoom.us/j/616308334)
+- When: TBD
+- Where: Zoom
 
 Before joining, make sure you install the [Zoom client](https://zoom.us) and test Microphone/video settings. If you prefer not to be on camera, or just want to listen in, that's absolutely fine too.
 
 ## Past meetings
 
+- [2019-02-26](#2019-02-26)
 - [2018-11-28](#2018-11-28)
 
 
 ## Agenda and notes
 
 ### Next meeting: 2019-02-26
+#### Agenda
+
+- Review of actions from last meeting
+
+#### Minutes
+
+- Attendees:
+- Video upload: 
+- Minutes:
+`<add notes here>`
+
+### 2019-02-26
 #### Agenda
 
 - Review of actions from last meeting
@@ -26,9 +39,11 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 #### Minutes
 
 - Attendees:
-- Video upload: 
+- Video upload: https://zoom.us/recording/share/2GOFW8UGk7Lu9ob5luUkp6-z8FgVU3BkksTv_QjI8_qwIumekTziMw
 - Minutes:
 `<add notes here>`
+
+
 
 ### 2018-11-28
 #### Agenda
