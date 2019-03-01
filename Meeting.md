@@ -16,7 +16,7 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 
 ## Agenda and notes
 
-### Next meeting: 2019-02-26
+### Next meeting: TBD
 #### Agenda
 
 - Review of actions from last meeting
@@ -38,10 +38,51 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 
 #### Minutes
 
-- Attendees:
+- Attendees: Alfonso Acosta, Daniel Holbach, Hidde Beydals, James Pruitt, Justin Barrick, Michael Bridgen, Stefan Prodan, Tamao Nakahara
 - Video upload: https://zoom.us/recording/share/2GOFW8UGk7Lu9ob5luUkp6-z8FgVU3BkksTv_QjI8_qwIumekTziMw
 - Minutes:
-`<add notes here>`
+  - Introductions:
+    - Justin Barrick, works at Mesosphere, has been contributing "off and on" to Flux and is maintainer of Flux.
+    - Alfonso (Fons) Acosta, recently rejoined Weaveworks, works on Flux, not familiar with all the details yet. Very excited about Weave Flux and its activity and community. The vibe is great too.
+  - Review of action items
+    - ✅ Daniel/Michael to put together strawman for helm-op-1.0 release. TBD in separate "Flux Roadmap" agenda item.
+    - Integrations tests, TBD in separate agenda item.
+    - ✅ Set up meeting.
+    - ✅ Set up mailing list. Here came a reminder for everyone to subscribe to the [flux-dev mailing list](https://groups.google.com/forum/#!forum/flux-dev). It's not meant to replace Slack, but to allow for longer, more structured conversations.
+  - Flux Roadmap
+    - Michael made clear that there's no published roadmap, but that there is a list of things which are being worked on that are realistic to land soon.
+    - Big ticket items to land soon:
+      - Signing and fully verifying commits. First half has landed (Hidde): signing everything (sync tag and commits get signed) is done, verification needs to be done still, is about 25% of the remaining part. Alfonso asked if it's a backwards compatibility problem, Hidde clarified that it's behind a flag which needs to be enabled and will only verify commits which land after enabling the flag. Daniel asked if it was going to be turned on by default at some stage. This will be decided after evaluating the user experience because it requires manual steps.
+      - Garbage collection of resources. In a good state, to be landed soon. It brings us much to closer to "Flux reflects the state in git in the cluster".
+      - Allowing certain namespaces. We'll be graduating this feature from experimental to GA by extending it to cover everything. (Fons worked on this. A couple more weeks.)
+    - Experimental, or not started yet:
+      - Readonly mode (sync only, don't write sync-tag).
+      - Integrate configuration generators into Flux. Not just flat YAML files, e.g. ksonnet/kustomize users. Fons has been working on a PoC, or rather writing a design spec. This is getting even more relevant as kustomize is likely going to get merged into kubernetes.
+        - ACTION: Fons to send proposal to mailing list too.
+    - Comments and expected changes/features to land in the next months
+      - Justin [sent a post to the dev list](https://groups.google.com/forum/#!topic/flux-dev/PneuD0lWR5M) about writing changes in the cluster back to git. His idea was having two daemons, one which would write changes back to git. It would have to live in Flux git, but Justin wasn't sure how people would feel about it. It would make things easier, more composable and enable interesting CI/CD interactions. It'd be quite a bit of work. Fons asked for general overview and a few use-cases. Justin explained that Flux would have rules and heuristics, which would allow Flux to figure out from Kubernetes which changes to commit to git. Flux does this for images already. This would be more generic. Justin's use-case was a backup workflow using the VolumeSnapshot API. He wanted Flux to write the resources to Git, so if the cluster blows up, things could be easily restored (he has an operator which does the backup already, but the information needed to be made persistent). Fons asked if this was going to apply to every resource in the cluster. Justin said it would depend on the heuristics (e.g. applied by kubectl?, change to an annotation, or through a deployment?). Michael added: some bits of manifests like checkpointing HPA data back to git, so it doesn't always start by 0. It'd be hard though to generally rule out feedback loops, so causality only flows one way. Fons wondered if `kubediff` could be tied in and there'd be a way to easily reconcile changes. The idea being to provide people with better tools to resolve these differences, e.g. "no, it wasn't accident" vs. "yes, please persist this change". A "fluxctl diff" could show you the differences. Stefan suggested that a "dry-run" option could test this, using the new dry-run API (beta in Kubernetes 1.13).
+        - ACTION: Folks to reply on the mailing list to proposal.
+      - Helm Operator 1.0 roadmap: shopping list of items on the list, we want comments. 
+        - Bump API version to `v1` (Kubernetes CRD version).
+        - Put a hook into Helm Operator, so you can poke it and tell it to look at Git (this is in fluxd already).
+        - Extend supported formats of images in Helm charts.
+        - Break out Helm operator into its own repository. (We'll at least attempt this.)
+        - Feedback and questions:
+          - What to do if Helm moves to v3? 1) No Tiller, everything client-side. 2) Move to CRD model. Stefan explained which bits will change (don't talk to Tiller any more, let Helm client bootstrap, query CRD through Kubernetes). It will be an interesting challenge to support v2 and v3 and ensure compatibility.
+          - Stefan explained that an interesting change will land in Helm (probably backported to Helm v2): use Docker registries for Helm repositories. Maybe use in Helm Operator 1.1?
+        - ACTION: <Somebody> to bring up Helm Op 1.0 on mailing list, ask for feedback. (Opportunity to ask people for testing before we release.)
+  - fluxctl in Chocolatey: James worked on getting the Windows binary into Chocolatey ([Github issue](https://github.com/weaveworks/flux/issues/1363)). Binary build and verification process should be owned the Weaveworks org, right now it's in James's Github ([link](https://github.com/JimPruitt/chocolatey-packages)). It'd be great to open this up to more folks and automate it. Testing packages is a bit hard because of provisioning Windows VM where you can install, uninstall and add more unit tests, e.g. virus-scanning or whatever else. KVM can be used, Hyper-V too. There would be the option to leave the verification step to the Chocolatey community. Stefan asked about Appveyor (CI for .NET). Chocolatey seems to use Vagrant, which does not work on Appveyor. Fons has Appveyor experience too - they seem to provide communities with one VM for tests and have pre-built VMs.
+    - ACTION: Fons (and Stefan?) to talk to James to figure out the onboarding of Windows package submission. (Michael reminded everyone of more and more Azure people coming in, so quite some interest in Windows.) Folks to coordinate on Slack (and/or the mailing list).
+    - Some discussion about Kubernetes entirely on Windows. Stefan clarified that Azure would deploy Flux on a Linux node.
+    - Some discussion about Arm builds, some folks pointed towards drone.io. The question: do we want to add build profiles for Arm, Windows, etc.?
+  - Integration tests, next steps: [the PR](https://github.com/weaveworks/flux/pull/1101) has been sitting around for a bit. We ran into issues because it required Kubernetes in an already containerised environment. There was discussion about Docker-on-Docker, or running minikube in CircleCI. Stefan built end-to-end testing of `flagger` in CircleCI using Kubernetes Kind, which uses Istio and tons of things. Using just Flux should be loads easier - just use a small git server. Justin uses end-to-end test of flux-operator (and other things) in Drone using `localkube`, but would go the Kubernetes Kind route today. Stefan recommended CircleCI because we already use it and it has enough memory.
+    - ACTION: Michael/Stefan/Justin to discuss this on the mailing list or Slack. Stefan to start discussion about using Kind (discussion will be: which tests to use, most scripts for testing should be already there). Nick has written skaffolding for running tests already.
+  - Next meeting: agreement on once per month.
+    - ACTION: Daniel to plan next meeting.
+
+
+
+
 
 
 
