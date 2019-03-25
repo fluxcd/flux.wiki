@@ -8,24 +8,20 @@ The next meeting is going to take place:
 
 Before joining, make sure you install the [Zoom client](https://zoom.us) and test Microphone/video settings. If you prefer not to be on camera, or just want to listen in, that's absolutely fine too.
 
-## Upcoming meeting
-### Agenda
-
- - Review of action items from last meeting
- - Next meeting?
-
-## Past meetings
-
-- [2019-02-26](#2019-02-26)
-- [2018-11-28](#2018-11-28)
-
-
 ## Agenda and notes
 
-### Next meeting: TBD
+### Next meeting: 2019-03-26 17:00 UTC
 #### Agenda
 
 - Review of actions from last meeting
+  - Fons to send proposal to mailing list too (configuration generators).
+  - Folks to reply on the mailing list to (Justin's) proposal.
+  - Bring up Helm Op 1.0 on mailing list, ask for feedback. (Opportunity to ask people for testing before we release.)
+  - Fons (and Stefan?) to talk to James to figure out the onboarding of Windows package submission. (Michael reminded everyone of more and more Azure people coming in, so quite some interest in Windows.) Folks to coordinate on Slack (and/or the mailing list).
+  - Michael/Stefan/Justin to discuss integration tests on the mailing list or Slack. Stefan to start discussion about using Kind (discussion will be: which tests to use, most scripts for testing should be already there). Nick has written skaffolding for running tests already.
+  - ✅ Daniel to plan next meeting.
+- Helm-op 1.0 status
+- Next meeting (DST change, etc?)
 
 #### Minutes
 
@@ -33,6 +29,14 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 - Video upload: 
 - Minutes:
 `<add notes here>`
+
+
+
+## Past meetings
+
+- [2019-02-26](#2019-02-26)
+- [2018-11-28](#2018-11-28)
+
 
 ### 2019-02-26
 #### Agenda
