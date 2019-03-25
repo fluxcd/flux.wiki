@@ -20,7 +20,7 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
   - Fons (and Stefan?) to talk to James to figure out the onboarding of Windows package submission. (Michael reminded everyone of more and more Azure people coming in, so quite some interest in Windows.) Folks to coordinate on Slack (and/or the mailing list).
   - Michael/Stefan/Justin to discuss integration tests on the mailing list or Slack. Stefan to start discussion about using Kind (discussion will be: which tests to use, most scripts for testing should be already there). Nick has written skaffolding for running tests already.
   - ✅ Daniel to plan next meeting.
-- Helm-op 1.0 status
+- [Helm-op 1.0](https://github.com/weaveworks/flux/issues?utf8=%E2%9C%93&q=label%3Ahelm-op-1.0+) status
 - Next meeting (DST change, etc?)
 
 #### Minutes
