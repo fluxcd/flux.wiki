@@ -26,7 +26,7 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 #### Minutes
 
 - Attendees:
-- Video upload: 
+- Video upload: https://zoom.us/recording/play/3H-85TOJQYyhnOZ7xiOP2cHRnyhPsqPmWEiYuJNq3EdeF_W0sZyuU4MzCe6Qxop-?continueMode=true
 - Minutes:
 `<add notes here>`
 
