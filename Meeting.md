@@ -3,30 +3,21 @@
 The Flux developer community holds public meetings to discuss where Flux is going, to get feedback and to create an opportunity to get to know each other face-to-face and in a more immediate fashion than on Slack.
 
 The next meeting is going to take place:
-- When: 2019-03-26 17:00 UTC
+- When: TBD
 - Where: [Zoom](https://zoom.us/j/5255717015)
 
 Before joining, make sure you install the [Zoom client](https://zoom.us) and test Microphone/video settings. If you prefer not to be on camera, or just want to listen in, that's absolutely fine too.
 
 ## Agenda and notes
-
-### Next meeting: 2019-03-26 17:00 UTC
-#### Agenda
+### Agenda
 
 - Review of actions from last meeting
-  - Fons to send proposal to mailing list too (configuration generators).
-  - Folks to reply on the mailing list to (Justin's) proposal.
-  - Bring up Helm Op 1.0 on mailing list, ask for feedback. (Opportunity to ask people for testing before we release.)
-  - Fons (and Stefan?) to talk to James to figure out the onboarding of Windows package submission. (Michael reminded everyone of more and more Azure people coming in, so quite some interest in Windows.) Folks to coordinate on Slack (and/or the mailing list).
-  - Michael/Stefan/Justin to discuss integration tests on the mailing list or Slack. Stefan to start discussion about using Kind (discussion will be: which tests to use, most scripts for testing should be already there). Nick has written skaffolding for running tests already.
-  - ✅ Daniel to plan next meeting.
-- [Helm-op 1.0](https://github.com/weaveworks/flux/issues?utf8=%E2%9C%93&q=label%3Ahelm-op-1.0+) status
-- Next meeting (DST change, etc?)
+- Next meeting
 
-#### Minutes
+### Minutes
 
 - Attendees:
-- Video upload: https://zoom.us/recording/play/3H-85TOJQYyhnOZ7xiOP2cHRnyhPsqPmWEiYuJNq3EdeF_W0sZyuU4MzCe6Qxop-?continueMode=true
+- Video upload: 
 - Minutes:
 `<add notes here>`
 
@@ -34,8 +25,31 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 
 ## Past meetings
 
+- [2019-03-26](#2019-03-26)
 - [2019-02-26](#2019-02-26)
 - [2018-11-28](#2018-11-28)
+
+### 2019-03-26
+#### Agenda
+
+- Review of actions from last meeting
+- [Helm-op 1.0](https://github.com/weaveworks/flux/issues?utf8=%E2%9C%93&q=label%3Ahelm-op-1.0+) status
+- Next meeting (DST change, etc?)
+
+#### Minutes
+
+- Attendees: Alfonso Acosta, Daniel Holbach, Hidde Beydals, Michael Bridgen, Stefan Prodan
+- Video upload: https://zoom.us/recording/play/3H-85TOJQYyhnOZ7xiOP2cHRnyhPsqPmWEiYuJNq3EdeF_W0sZyuU4MzCe6Qxop-?continueMode=true
+- Minutes:
+  - Fons to send proposal to mailing list too (configuration generators).
+  - Folks to reply on the mailing list to (Justin's) proposal.
+  - Bring up Helm Op 1.0 on mailing list, ask for feedback. (Opportunity to ask people for testing before we release.)
+  - Fons (and Stefan?) to talk to James to figure out the onboarding of Windows package submission. (Michael reminded everyone of more and more Azure people coming in, so quite some interest in Windows.) Folks to coordinate on Slack (and/or the mailing list).
+  - Michael/Stefan/Justin to discuss integration tests on the mailing list or Slack. Stefan to start discussion about using Kind (discussion will be: which tests to use, most scripts for testing should be already there). Nick has written skaffolding for running tests already.
+  - Daniel to plan next meeting.
+
+
+
 
 
 ### 2019-02-26
