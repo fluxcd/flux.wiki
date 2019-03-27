@@ -41,14 +41,36 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 - Attendees: Alfonso Acosta, Daniel Holbach, Hidde Beydals, Michael Bridgen, Stefan Prodan
 - Video upload: https://zoom.us/recording/play/3H-85TOJQYyhnOZ7xiOP2cHRnyhPsqPmWEiYuJNq3EdeF_W0sZyuU4MzCe6Qxop-?continueMode=true
 - Minutes:
-  - Fons to send proposal to mailing list too (configuration generators).
-  - Folks to reply on the mailing list to (Justin's) proposal.
-  - Bring up Helm Op 1.0 on mailing list, ask for feedback. (Opportunity to ask people for testing before we release.)
-  - Fons (and Stefan?) to talk to James to figure out the onboarding of Windows package submission. (Michael reminded everyone of more and more Azure people coming in, so quite some interest in Windows.) Folks to coordinate on Slack (and/or the mailing list).
-  - Michael/Stefan/Justin to discuss integration tests on the mailing list or Slack. Stefan to start discussion about using Kind (discussion will be: which tests to use, most scripts for testing should be already there). Nick has written skaffolding for running tests already.
-  - Daniel to plan next meeting.
-
-
+  - Review of actions from last meeting:
+    - Fons to send [proposal](https://docs.google.com/document/d/1ebAjaZF84G3RINYvw8ii6dO4-_zO645j8Hb7mvrPKPY/edit) to mailing list too (configuration generators).
+      - Hasn't happened yet. Instead Fons was busy working on proof-on-concept.
+      - [Draft PR](https://github.com/weaveworks/flux/pull/1848), [kustomize support issue](https://github.com/weaveworks/flux/issues/1261), [kubecfg & jsonnet issue](https://github.com/weaveworks/flux/issues/1811).
+      - ACTION: Fons to send to mailing list.
+    - Folks to reply on the mailing list to [(Justin's) proposal](https://groups.google.com/forum/#!topic/flux-dev/PneuD0lWR5M).
+      - Looks like discussion is continuing on the list.
+    - Bring up [Helm Op 1.0](https://github.com/weaveworks/flux/issues?utf8=%E2%9C%93&q=label%3Ahelm-op-1.0+) on mailing list, ask for feedback. (Opportunity to ask people for testing before we release.)
+      - ACTION: Daniel to add this to meeting minutes.
+      - We want to let people know what we feel needs to happen for the Helm operator to be 1.0 material and get feedback.
+    - Fons (and Stefan?) to talk to James to figure out the onboarding of Windows package submission. (Michael reminded everyone of more and more Azure people coming in, so quite some interest in Windows.) Folks to coordinate on Slack (and/or the mailing list).
+      - Fons pinged Jim on mail. Try mailing list next.
+    - Michael/Stefan/Justin to discuss integration tests on the mailing list or Slack. Stefan to start discussion about using Kind (discussion will be: which tests to use, most scripts for testing should be already there). Nick has written skaffolding for running tests already.
+      - Stefan did [parallel work](https://github.com/weaveworks/flux/pull/1800) to Nick's PR: adding end-to-end test infrastructure. Currently stuck at generating SSH keys, Stefan is busy the next days.
+      - Uses CircleCI machine as actual VM, spins up Kubernetes Kind in Docker machine. Installs Tiller, build Flux and image, push to Kind cluster. Then apply Helm install of Flux. Kind uses actual code of PR in question, not what's on quay.io. Flux starts up, spin up git container (alpine image, spin up git server, pulls `flux-get-started` repo), hook up with Flux, check if all workloads of git repo are deployed in the cluster afterwards.
+      - SSH secret is currently hard-coded in YAML. Michael has worked on some prior-art. Can share. Stefan is busy right now, so merge now, then file issue and have somebody fix it. Fons is happy to pick it up.
+      - Right now only bootstrap test, but all in all we are quite close to using more test-cases. Some discussion about how to run multiple tests and how to parallelise this (using different namespaces, etc).
+      - New idea: build `fluxctl` and use it to sync.
+      - End-to-end tests can be run using Kubernetes Kind locally, you only need 3G of RAM.
+      - ACTION: Somebody(?) merge Stefan's PR. Somebody(?) file issue about SSH key. Fons to pick it up.
+      - Next: review [Nick's PR](https://github.com/weaveworks/flux/pull/1101) and see which parts can still be used.
+  - [Helm operator 1.0](https://github.com/weaveworks/flux/issues?utf8=%E2%9C%93&q=label%3Ahelm-op-1.0+) status
+    - ACTION: Stefan to do Helm chart release.
+    - ACTION: Michael to look into [splitting helm-operator in its own repo](https://github.com/weaveworks/flux/issues/1770).
+    - [Supporting even more patterns to specify images in `FluxHelmRelease`](https://github.com/weaveworks/flux/issues/1262) is the most work right now. 
+    - Hidde is working on an issue related to [changing the repository url](https://github.com/weaveworks/flux/issues/1850). This is helm-op-1.0 material now too.
+    - ACTION: To send email about helm-op-1.0 project to mailing list.
+  - Meeting time change
+    - Europe has a DST change coming up which would make the meeting an hour later. As that's where most of the meeting participators are, let's move to 16:00 UTC instead of 17:00 UTC.
+    - ACTION: Daniel to plan/announce next meeting.
 
 
 
