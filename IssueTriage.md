@@ -30,6 +30,10 @@ Here's some responses that fall short:
 
 If you're not sure on what the next step should be, you can escalate -- either @-mention someone, or bring the issue up in Slack.
 
+### Estimating the severity of an issue
+
+As well as responding to the issue author, it will also help our future selves to have some idea of the severity or urgency of an issue. If it sounds like a bug has a chance of destroying data, or will affect many people, label it as "High user impact".
+
 ## When to close an issue
 
 Try to seek the issue author's permission to close an issue, especially if it does not have a straight-forward fix in a PR, or isn't directly addressed by an FAQ.
