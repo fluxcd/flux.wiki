@@ -22,11 +22,14 @@ Here's some meaningful responses:
  - explained what may be going on, requested fluxd logs to look for clues
  - linked to a particular FAQ entry, and asked "Does this answer your question?"
  - labelled with "bug", and indicated that we'll come up with a fix
+ - labelled "blocked-needs-validation", and posted a comment saying "we're going to try and reproduce this"
 
 Here's some responses that fall short:
 
  - issue labelled as "question"
  - speculated on the cause of the problem described, but didn't give a next action
+
+Labelling an issue as `bug` implies that the next action is to do some work to fix the bug. If you are not sure that it's really a bug (as opposed to a bad config, or misunderstanding, say), label as `blocked-needs-validation` and a short comment indicating that we'll be trying to reproduce the problem.
 
 If you're not sure on what the next step should be, you can escalate -- either @-mention someone, or bring the issue up in Slack.
 
