@@ -1,6 +1,6 @@
 (This is at present a statement of how we _think_ we will do this. To be altered once it has met with reality.)
 
-The aim of planning releases is to have some degree of predictability to when bugs wil lbe fixed and features added. For example, so we can have some confidence in making statements like "this will be fixed in the next patch release, which is due in a week's time"; or, "your PR should be included in the next feature release, which is in three weeks".
+The aim of planning releases is to have some degree of predictability to when bugs will be fixed and features added. For example, so we can have some confidence in making statements like "this will be fixed in the next patch release, which is due in a week's time"; or, "your PR should be included in the next feature release, which is in three weeks".
 
 It also gives us a bit of framing to be able to discuss what issues to go after, and which features to .
 
