@@ -12,12 +12,11 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 ### Agenda
 
 - Review of actions from last meeting
-- Next meeting
 
 ### Minutes
 
 - Attendees:
-- Video upload: https://zoom.us/recording/share/Z954wDyMrirw3aY-XOc-5_2VEz5ph75r6qTvJVo16qCwIumekTziMw 
+- Video upload:  
 - Minutes:
 `<add notes here>`
 
@@ -25,9 +24,36 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 
 ## Past meetings
 
+- [2019-04-30](#2019-04-30)
 - [2019-03-26](#2019-03-26)
 - [2019-02-26](#2019-02-26)
 - [2018-11-28](#2018-11-28)
+
+### 2019-04-30
+#### Agenda
+
+- Updates from Weave Flux meeting (Fons, Daniel, Hidde, Michael) in London
+- Review of actions from last meeting
+- [Helm-op 1.0](https://github.com/weaveworks/flux/issues?utf8=%E2%9C%93&q=label%3Ahelm-op-1.0+) status
+
+#### Minutes
+
+- Attendees: Alfonso Acosta, Daniel Holbach, Hidde Beydals, Michael Bridgen, Stefan Prodan
+- Video upload: https://zoom.us/recording/play/CkUY45Pgz10ITj_mUV0jZukJznpBXzJIayb6Be-qzQhqZZuJdmi0LZ55ubqnr2Oj?continueMode=true
+- Minutes:
+  - Updates from Weave Flux meeting (Fons, Daniel, Hidde, Michael) in London
+    - Regular release cycle: Helps with predictability ("when does fix X go in?"), we want feature releases (every 2 months) and patch releases (every 2 weeks). We'll use [milestones in Github](https://github.com/weaveworks/flux/milestones) for this.
+    - [Helm Operator 1.0](https://github.com/weaveworks/flux/issues?utf8=%E2%9C%93&q=label%3Ahelm-op-1.0+): image pattern support and git repository split are still to be done.
+    - Flux Architecture changes: Fons has been working on enabling Flux to understand generated manifests. Users want to re-use manifests across different environments (using kustomize, etc). [Proposal doc](https://docs.google.com/document/d/1ebAjaZF84G3RINYvw8ii6dO4-_zO645j8Hb7mvrPKPY/edit), [Pull request](https://github.com/weaveworks/flux/pull/1848). Instructions for testing this are in the PR and people are already giving feedback. Also: kubeyaml use will be phased out.
+    - Documentation: we want versioned docs - but don't have a clear dream solution for this yet. We are considering adding Flux tutorials to our Katacodas.
+      - ACTION: Daniel to do research, start discussion on mailing list about versioned docs
+      - ACTION: Daniel to review tutorials, check in with Ben to see how much work it is.
+    - End to end testing: e2e testing is already set up, we want more examples added. Some work is: make it easy to [run e2e tests locally](https://github.com/weaveworks/flux/pull/1895). Another problem is CircleCI infrastructure being a bit flaky right now - pay for advanced account?
+  - Webhooks in Flux: some discussion about webhooks, bitbucket and fluxcloud.
+  - Helm Summit: Kingdon wants to present Helm operator at Helm Summit. Some discussion.
+    - ACTION: Stefan to collaborate with Kingdon on this.
+  - Review actions from last meeting: all done.
+
 
 ### 2019-03-26
 #### Agenda
