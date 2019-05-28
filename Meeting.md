@@ -44,7 +44,7 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 #### Minutes
 
 - Attendees: Alfonso Acosta, Daniel Holbach, Hidde Beydals, Michael Bridgen, Stefan Sedich
-- Video upload: TBA
+- Video upload: https://zoom.us/recording/share/JdKYOSTccvDgbTyCR6FZ16-w0uVBCRgrgOA9t4XTVfWwIumekTziMw
 - Minutes: TBA
 
 
