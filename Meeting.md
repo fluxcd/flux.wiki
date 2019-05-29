@@ -32,12 +32,13 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 
 
 
-
-
 ### 2019-05-28
 #### Agenda
 
 - Review of actions from last meeting
+  - ACTION: Daniel to start conversation with Stefan about Gitbook, figure out next steps. Follow up on mailing list and see if there's people who are interested in helping out.
+  - ACTION: Daniel to talk to Ben about tutorials.
+  - ACTION: Daniel to find out from Stefan if he worked with Kingdon on Helm Summit things.
 - [Helm-op 1.0](https://github.com/weaveworks/flux/issues?utf8=%E2%9C%93&q=label%3Ahelm-op-1.0+) status
 - `blocked-needs-validation` issues
 
@@ -45,7 +46,25 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 
 - Attendees: Alfonso Acosta, Daniel Holbach, Hidde Beydals, Michael Bridgen, Stefan Sedich
 - Video upload: https://zoom.us/recording/share/JdKYOSTccvDgbTyCR6FZ16-w0uVBCRgrgOA9t4XTVfWwIumekTziMw
-- Minutes: TBA
+- Minutes:
+  - Review of actions from last meeting
+    - ACTION: Daniel to start conversation with Stefan about Gitbook, figure out next steps. Follow up on mailing list and see if there's people who are interested in helping out.
+    - ACTION: Daniel to talk to Ben about tutorials.
+    - ACTION: Daniel to find out from Stefan if he worked with Kingdon on Helm Summit things.
+  - [Helm-op 1.0](https://github.com/weaveworks/flux/issues?utf8=%E2%9C%93&q=label%3Ahelm-op-1.0+) status
+    - (Originally not on the list) Rollback support is finished. Currently end-to-end tests have issues.
+    - Image format needs to be worked on.
+  - Roadmap update:
+    - Since we implemented regular release cycle, no feature release yet but planned for next week. Things are looking good.
+    - Patch releases (every two weeks) went very smoothly.
+    - After feature release next week: plan is to work on consolidation, docs and general clean up for some time.
+      - ACTION: Daniel to talk to Michael about blogging about the release, etc.
+  - `blocked-needs-validation` issues
+    - We need help with these issues. Sometimes it takes a bit of time to reproduce an issue or get all the relevant information together.
+    - ACTION: Daniel to update contributions doc and point people to it.
+  - Some discussion of running fluxd locally.
+  - Stefan Sedich has been working on running Flux as non-root.
+    - ACTION: Michael to talk to Stefan offline to discuss prior work on this.
 
 
 
