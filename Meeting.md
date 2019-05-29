@@ -36,9 +36,6 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 #### Agenda
 
 - Review of actions from last meeting
-  - ACTION: Daniel to start conversation with Stefan about Gitbook, figure out next steps. Follow up on mailing list and see if there's people who are interested in helping out.
-  - ACTION: Daniel to talk to Ben about tutorials.
-  - ACTION: Daniel to find out from Stefan if he worked with Kingdon on Helm Summit things.
 - [Helm-op 1.0](https://github.com/weaveworks/flux/issues?utf8=%E2%9C%93&q=label%3Ahelm-op-1.0+) status
 - `blocked-needs-validation` issues
 
