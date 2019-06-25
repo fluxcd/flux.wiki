@@ -40,7 +40,7 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 #### Minutes
 
 - Attendees: TBD
-- Video upload: TBD
+- Video upload: https://zoom.us/recording/share/OU1kGandNh9JvR4rx5O_osQzZViyHFd5SlQStmHiCGSwIumekTziMw
 - Minutes:
   - TBD
 
