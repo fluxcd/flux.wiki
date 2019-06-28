@@ -39,7 +39,7 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 
 #### Minutes
 
-- Attendees: TBD
+- Attendees: Alan J Castonguay, Daniel Holbach, Hidde Beydals, Michael Bridgen, Waldemar Biller
 - Video upload: https://zoom.us/recording/share/OU1kGandNh9JvR4rx5O_osQzZViyHFd5SlQStmHiCGSwIumekTziMw
 - Minutes:
   - Review of actions from last time, remaining
