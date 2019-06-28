@@ -42,7 +42,28 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 - Attendees: TBD
 - Video upload: https://zoom.us/recording/share/OU1kGandNh9JvR4rx5O_osQzZViyHFd5SlQStmHiCGSwIumekTziMw
 - Minutes:
-  - TBD
+  - Review of actions from last time, remaining
+    - ACTION: Daniel and gitbooks - moved to https://github.com/weaveworks/flux/pull/2152
+    - ACTION: Daniel to talk to Ben about tutorials - needs to happen still
+    - ACTION: Daniel to talk to Michael about blogging about the release
+  - Alan J Castonguay: [support triggering via webhook](https://github.com/weaveworks/flux/issues/1128)
+    - No objections to getting this done, no competition with Weave Cloud. Especially after applying for CNCF Sandbox and prior week in [fluxcloud](https://github.com/justinbarrick/fluxcloud) this is a good idea.
+    - Just needs somebody to work on this, Weaveworks folks are a bit busy right now. After Flux move to its own organisation this could be much easier.
+    - Can't use Weave Cloud AND use fluxcloud at the same time, some code needs to move out of `fluxd` into its own.
+  - Waldemar Biller: integration with kustomize - is it available?
+    - Yes, it's released in 1.13.0, but marked as 'experimental'. Please give feedback.
+    - There are a couple of people testing it.
+  - Michael Bridgen: Flux CNCF
+    - We applied for CNCF Sandbox status for Flux. Two people from the CNCF Technical Oversight Committee have agreed to be sponsors. Michelle Noorali from Microsoft and Xiang Li from Alibaba. We are working on logistics right now.
+    - [Weave Cloud bits](https://github.com/weaveworks/flux/milestone/16) are being moved out.
+    - This might bring more contributors (Flux living in a neutral home).
+    - Some discussion of splitting out helm-op into its own repository. Probably better to move after org move.
+  - After 1.13.0 release: focus consolidation, docs, bug fixes.
+    - Continuing the [docs](https://github.com/weaveworks/flux/pull/2152) work.
+    - Please help: review [blocked-needs-validation](https://github.com/weaveworks/flux/issues?q=is%3Aissue+is%3Aopen+label%3Ablocked-needs-validation) issues, e.g. try to reproduce, add more information.
+
+
+
 
 
 ### 2019-05-28
