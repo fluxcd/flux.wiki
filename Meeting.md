@@ -35,7 +35,7 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 #### Agenda
 
 - Review of actions from last meeting
-- TBD
+- <open agenda>
 
 #### Minutes
 
