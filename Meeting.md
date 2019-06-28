@@ -43,7 +43,7 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
 - Video upload: https://zoom.us/recording/share/OU1kGandNh9JvR4rx5O_osQzZViyHFd5SlQStmHiCGSwIumekTziMw
 - Minutes:
   - Review of actions from last time, remaining
-    - ACTION: Daniel and gitbooks - moved to https://github.com/weaveworks/flux/pull/2152
+    - ACTION: Daniel start discussion about gitbooks - moved to https://github.com/weaveworks/flux/pull/2152
     - ACTION: Daniel to talk to Ben about tutorials - needs to happen still
     - ACTION: Daniel to talk to Michael about blogging about the release
   - Alan J Castonguay: [support triggering via webhook](https://github.com/weaveworks/flux/issues/1128)
