@@ -47,7 +47,7 @@ Before joining, make sure you install the [Zoom client](https://zoom.us) and tes
     - ACTION: Daniel to talk to Ben about tutorials - needs to happen still
     - ACTION: Daniel to talk to Michael about blogging about the release
   - Alan J Castonguay: [support triggering via webhook](https://github.com/weaveworks/flux/issues/1128)
-    - No objections to getting this done, no competition with Weave Cloud. Especially after applying for CNCF Sandbox and prior week in [fluxcloud](https://github.com/justinbarrick/fluxcloud) this is a good idea.
+    - No objections to getting this done. Especially after applying for CNCF Sandbox and prior art in [fluxcloud](https://github.com/justinbarrick/fluxcloud) this is a good idea.
     - Just needs somebody to work on this, Weaveworks folks are a bit busy right now. After Flux move to its own organisation this could be much easier.
     - Can't use Weave Cloud AND use fluxcloud at the same time, some code needs to move out of `fluxd` into its own.
   - Waldemar Biller: integration with kustomize - is it available?
