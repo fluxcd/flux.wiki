@@ -1,3 +1,5 @@
+## 2019-07-08 Flux is moving house
+
 We'll be moving the weaveworks/flux repo, and associated repos, to a
 [new GitHub org][1], and publishing container images to a [new DockerHub
 org][2], this week.
