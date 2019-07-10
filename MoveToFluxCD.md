@@ -1,4 +1,14 @@
-## 2019-07-08 Flux is moving house
+## 2019-07-10: Flux has moved house
+
+### Notice for Helm chart users
+
+Unfortunately and against expectations the move broke our Helm chart
+repository due to GitHub redirecting everything except for GitHub page
+URLs.
+
+**The new chart repository URL is:** https://fluxcd.github.io/flux.
+
+## 2019-07-08: Flux is moving house
 
 We'll be moving the weaveworks/flux repo, and associated repos, to a
 [new GitHub org][1], and publishing container images to a [new DockerHub
