@@ -1,0 +1,1 @@
+Bootstrapping a cluster is one of the few places where understanding dependencies between resources is unavoidable. For example, it is usually necessary to have cert-manager available before starting webhooks; and certainly desirable for webhooks to be installed before creating any application resources.
